@@ -1,0 +1,9 @@
+{"event_time": "2026-02-18T22:04:25.485050", "ip_address": "185.224.33.69", "campaign_id": "cmp_2", "user_id": "12a8a3c0-7660-4550-bae8-043c27eff7d0", "ad_id": "ad_27", "browser": "Edge", "os": "Windows"}
+{"event_time": "2026-02-18T22:04:25.485078", "ip_address": "101.6.240.158", "campaign_id": "cmp_3", "user_id": "5e92a861-ebfa-48eb-81ea-9f8d27a96d28", "ad_id": "ad_64", "browser": "Edge", "os": "Android"}
+{"event_time": "2026-02-18T22:04:25.485313", "ip_address": "192.160.191.247", "campaign_id": "cmp_1", "user_id": "00ede014-a272-445b-aa9d-d0352c223f5d", "ad_id": "ad_45", "browser": "Chrome", "os": "Android"}
+{"event_time": "2026-02-18T22:04:25.485313", "ip_address": "23.155.23.167", "campaign_id": "cmp_3", "user_id": "d84aeb39-e4aa-42e6-a312-63d14e3a8d1b", "ad_id": "ad_10", "browser": "Chrome", "os": "Linux"}
+{"event_time": "2026-02-18T22:04:25.485313", "ip_address": "110.249.170.132", "campaign_id": "cmp_2", "user_id": "c8b1a0f5-d3c8-4043-a426-8d7a4e1b5fdd", "ad_id": "ad_27", "browser": "Edge", "os": "MacOS"}
+{"event_time": "2026-02-18T22:04:25.485313", "ip_address": "117.56.23.150", "campaign_id": "cmp_2", "user_id": "740a7b0f-667d-4778-9847-7a29dc36d730", "ad_id": "ad_65", "browser": "Chrome", "os": "MacOS"}
+{"event_time": "2026-02-18T22:04:25.485313", "ip_address": "112.251.228.51", "campaign_id": "cmp_1", "user_id": "c978c9da-37ec-41e1-9cbc-2db1b4b1260c", "ad_id": "ad_47", "browser": "Safari", "os": "iOS"}
+{"event_time": "2026-02-18T22:04:25.485833", "ip_address": "161.91.231.194", "campaign_id": "cmp_1", "user_id": "3be08eaf-b86a-4a24-afc7-fec99d63edae", "ad_id": "ad_39", "browser": "Chrome", "os": "Android"}
+{"event_time": "2026-02-18T22:04:25.485885", "ip_address": "31.167.19.43", "campaign_id": "cmp_2", "user_id": "33ea407e-0556-46fb-96ef-81bcf30c4ccf", "ad_id": "ad_43", "browser": "Firefox", "os": "Windows"}

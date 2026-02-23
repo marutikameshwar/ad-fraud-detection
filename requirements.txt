@@ -1,0 +1,6 @@
+pyspark==3.5.0
+delta-spark==3.0.0
+pandas
+faker
+numpy
+scikit-learn

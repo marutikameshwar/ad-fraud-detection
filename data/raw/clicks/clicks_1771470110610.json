@@ -1,0 +1,4 @@
+{"event_time": "2026-02-18T22:01:50.609832", "ip_address": "200.60.72.167", "campaign_id": "cmp_1", "user_id": "e1ed40d3-f132-4266-afe3-880cbb053d09", "ad_id": "ad_33", "browser": "Edge", "os": "iOS"}
+{"event_time": "2026-02-18T22:01:50.610167", "ip_address": "53.62.35.173", "campaign_id": "cmp_2", "user_id": "469edcbf-f722-429a-970f-0a4d97e87c0f", "ad_id": "ad_78", "browser": "Safari", "os": "Windows"}
+{"event_time": "2026-02-18T22:01:50.610311", "ip_address": "103.29.34.149", "campaign_id": "cmp_3", "user_id": "06cdf65a-fe02-43b3-9161-43dc6a46fec4", "ad_id": "ad_75", "browser": "Firefox", "os": "iOS"}
+{"event_time": "2026-02-18T22:01:50.610311", "ip_address": "195.173.170.102", "campaign_id": "cmp_1", "user_id": "8ef2379a-edfd-47d4-b460-0796f15fc2b0", "ad_id": "ad_17", "browser": "Edge", "os": "Android"}
